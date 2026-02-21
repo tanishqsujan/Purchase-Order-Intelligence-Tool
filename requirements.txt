@@ -1,0 +1,6 @@
+flask
+gunicorn
+pdfplumber
+pandas
+openpyxl
+python-dotenv
